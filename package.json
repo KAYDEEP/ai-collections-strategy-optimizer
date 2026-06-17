@@ -1,0 +1,23 @@
+{
+  "name": "collections-optimizer",
+  "version": "1.0.0",
+  "description": "AI-Based Collections Strategy Optimizer - Interview Assignment",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev"
+  },
+  "keywords": [
+    "collections",
+    "fintech",
+    "ai",
+    "llm",
+    "segmentation",
+    "lending"
+  ],
+  "author": "Interview Candidate",
+  "license": "UNLICENSED",
+  "private": true
+}
